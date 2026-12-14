@@ -67,7 +67,7 @@ Full-Stack Hotel Management Application
 
 A comprehensive hotel management platform designed to simplify hospitality operations, improve guest services, and streamline hotel administration.
 
-<h3>Key Features<h3/>:
+Key Features.
 - Room and reservation management
 - Guest information management
 - Check-in and checkout workflows
