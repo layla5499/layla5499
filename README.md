@@ -1,7 +1,7 @@
 <div align="center"><h1>Hi, I'm Layla Osman Ibrahim! 👋</h1><h3>Full-Stack Developer | Software Engineer | Cloud Computing (AWS) ☁️ | UI/UX Enthusiast</h3><p>Welcome to my GitHub profile! 🚀</p><p><strong>Thoughtful interfaces. Practical software. Scalable solutions.</strong></p><p>📍 Mogadishu, Somalia</p><p>
   <a href="https://github.com/layla5499"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-View%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:laylaosman111@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p></div>👩‍💻<h1> About Me </h1>
+</p></div>👩‍💻<h3> About Me </h3>
 I'm Layla Osman Ibrahim, a full-stack developer focused on creating modern, responsive, and user-friendly web applications. I bring together thoughtful interface design, practical backend development, and database-driven architecture to turn ideas into functional digital products.
 - 💼 Full-Stack Developer focused on modern web applications.
 - 🚀 Building complete frontend and backend solutions.
@@ -48,7 +48,7 @@ Full-Stack E-Commerce Web Application
 
 A modern, professional online shopping platform designed to provide customers with a seamless, secure, and engaging shopping experience.
 
-Key Features:
+<h3>Key Features </h3>:
 - Responsive customer storefront
 - Product catalogue and category management
 - Customer registration and authentication
