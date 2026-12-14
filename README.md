@@ -1,18 +1,19 @@
-# Hi, I'm Layla Osman Ibrahim! 👋
-
-### 💻 Full-Stack Developer | Software Engineer | UI/UX Enthusiast
-
-**Building Modern Digital Experiences Through Code and Creativity.**
+Hi, I'm Layla Osman Ibrahim! 👋
+Full-Stack Developer | Software Engineer | Cloud Computing (AWS) ☁️ | UI/UX Enthusiast
 
 Welcome to my GitHub profile! 🚀
 
-I'm **Layla Osman Ibrahim**, a passionate Full-Stack Developer specializing in designing and developing modern, responsive, scalable, and user-friendly web applications.
+Thoughtful interfaces. Practical software. Scalable solutions.
 
-I focus on transforming innovative ideas into powerful digital solutions through clean code, creative design, and efficient software architecture.
+📍 Mogadishu, Somalia
 
 ---
+<a href="https://github.com/layla5499"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-View%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:laylaosman111@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
 
 ## 👩‍💻 About Me
+I'm Layla Osman Ibrahim, a full-stack developer focused on creating modern, responsive, and user-friendly web applications. I bring together thoughtful interface design, practical backend development, and database-driven architecture to turn ideas into functional digital products.
 
 - 💼 **Full-Stack Developer** focused on modern web applications.
 - 🚀 Building complete frontend and backend solutions.
