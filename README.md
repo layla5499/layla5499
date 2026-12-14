@@ -1,94 +1,145 @@
-<div align="center">Hi, I'm Layla Osman Ibrahim! 👋
-Full-Stack Developer | Software Engineer
-Cloud Computing (AWS) ☁️ · UI/UX Enthusiast
+# Hi, I'm Layla Osman Ibrahim! 👋
 
-Thoughtful interfaces. Practical software. Scalable solutions.
+### 💻 Full-Stack Developer | Software Engineer | UI/UX Enthusiast
 
-📍 Mogadishu, Somalia
+**Building Modern Digital Experiences Through Code and Creativity.**
 
+Welcome to my GitHub profile! 🚀
 
-</div>👩‍💻 About Me
-I'm Layla Osman Ibrahim, a full-stack developer focused on creating modern, responsive, and user-friendly web applications. I bring together thoughtful interface design, practical backend development, and database-driven architecture to turn ideas into functional digital products.
-- 💻 Building complete frontend and backend solutions for the web.
-- 🎨 Designing intuitive, accessible, and responsive interfaces.
-- ⚙️ Working with REST APIs, authentication, and relational databases.
-- ☁️ Exploring cloud computing and deployment with AWS.
-- 🔐 Focused on clean code, performance, maintainability, and security.
-- 🤝 Open to software projects, technical collaborations, and professional opportunities.
-🛠️ Tech Stack & Tools
-<div align="center">Frontend Development
+I'm **Layla Osman Ibrahim**, a passionate Full-Stack Developer specializing in designing and developing modern, responsive, scalable, and user-friendly web applications.
 
+I focus on transforming innovative ideas into powerful digital solutions through clean code, creative design, and efficient software architecture.
 
+---
 
+## 👩‍💻 About Me
 
+- 💼 **Full-Stack Developer** focused on modern web applications.
+- 🚀 Building complete frontend and backend solutions.
+- 🎨 Creating elegant, responsive, and user-centered interfaces.
+- 🛠️ Working with React, JavaScript, Node.js, Express.js, and PostgreSQL.
+- 🔐 Developing secure authentication systems, REST APIs, and database-driven applications.
+- 💡 Passionate about software engineering, problem-solving, and technology innovation.
+- 🌍 Creating digital solutions that make a real-world impact.
+- 🤝 Open to professional opportunities and meaningful collaborations.
 
+---
 
-Backend & APIs
+## 🛠️ Tech Stack & Tools
 
+### 🎨 Frontend Development
 
+HTML5 • CSS3 • JavaScript • React.js • Tailwind CSS • Vite
 
+### ⚙️ Backend Development
 
-Database & ORM
+Node.js • Express.js • RESTful APIs • JWT Authentication • Django REST Framework
 
+### 🗄️ Database & ORM
 
-Cloud & Development Tools
+PostgreSQL • Prisma ORM
 
+### 🔧 Development Tools
 
+Git • GitHub • Visual Studio Code • npm
 
+### ✨ UI/UX & Design
 
-</div>🚀 Featured Projects
-🛍️ LAYLA E-Commerce
-Full-Stack E-Commerce Web Application
+Responsive Web Design • User Interface Design • User Experience • Modern Web Layouts
 
-A modern online shopping platform built around a responsive customer experience and an organized store-management workflow.
+---
 
-Key features:
-- Responsive customer storefront and product catalogue
-- User registration, authentication, and account pages
-- Shopping cart and checkout workflows
-- Inventory, products, categories, and orders management
-- Administrator dashboard and analytics
-- RESTful APIs and PostgreSQL database integration
-Technology: React · Tailwind CSS · Node.js · Express.js · PostgreSQL · Prisma
+## 🚀 Featured Projects
 
-Explore source code →
-🏨 OmniHotel — Hotel Management System
-Full-Stack Hotel Management Application
+### 🛍️ LAYLA E-Commerce
 
-A hotel management project designed to simplify hospitality operations, guest services, and administrative processes.
+**Full-Stack E-Commerce Web Application**
 
-Key features:
-- Room inventory and reservation management
-- Guest profiles and check-in/check-out workflows
-- Housekeeping and maintenance processes
-- Administration, occupancy, and revenue reporting
-Technology: React · Django REST Framework · PostgreSQL
-💡 What I Build
-- 🌐 Modern websites and web applications
-- 🛒 E-commerce platforms
-- 🏨 Hotel and business management systems
-- 📊 Administrative dashboards
-- 🔗 REST APIs and backend integrations
-- 🗄️ Database-driven applications
-- 📱 Responsive user interfaces
-🎯 Professional Focus
-I value clean code, thoughtful architecture, security, performance, and intuitive design. My focus is on delivering practical software that solves real problems and creates meaningful user experiences.
-Design with purpose. Develop with precision. Deliver with quality.
+A modern, professional online shopping platform designed to provide customers with a seamless, secure, and engaging shopping experience.
 
-📊 GitHub Activity
-Explore my repositories for full-stack applications and practical software projects.
+**Key Features:**
+- Responsive customer storefront
+- Product catalogue and category management
+- Customer registration and authentication
+- Shopping cart and checkout functionality
+- Professional admin dashboard
+- Inventory and order management
+- Customer account management
+- RESTful backend APIs
+- PostgreSQL database integration
+- Modern responsive UI/UX
 
-View all repositories
-🤝 Connect With Me
+**Technologies:** React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS
+
+🔗 [Explore LAYLA E-Commerce](https://github.com/layla5499/laylo-ecommerce)
+
+### 🏨 OmniHotel — Hotel Management System
+
+**Full-Stack Hotel Management Application**
+
+A comprehensive hotel management platform designed to simplify hospitality operations, improve guest services, and streamline hotel administration.
+
+**Key Features:**
+- Room and reservation management
+- Guest information management
+- Check-in and checkout workflows
+- Housekeeping management
+- Administrative dashboard
+- Room availability tracking
+- Occupancy and revenue reporting
+
+**Technologies:** React.js, Django REST Framework, PostgreSQL
+
+---
+
+## 💡 What I Build
+
+- 🌐 Modern Websites & Web Applications
+- 🛒 E-Commerce Platforms
+- 🏨 Hotel & Business Management Systems
+- 📊 Professional Administrative Dashboards
+- 🔗 RESTful APIs & Backend Integrations
+- 🗄️ Database-Driven Applications
+- 📱 Responsive Web Interfaces
+- 🎨 Modern UI/UX Experiences
+
+---
+
+## 🎯 Professional Focus
+
+My work focuses on creating reliable, scalable, and visually engaging digital products.
+
+I value clean code, thoughtful system architecture, performance, security, and intuitive user experiences.
+
+**My approach:** Design with purpose. Develop with precision. Deliver with quality.
+
+---
+
+## 📊 GitHub Activity
+
+Explore my repositories to discover full-stack applications, software development projects, and practical technology solutions.
+
+🔗 [Explore My GitHub Repositories](https://github.com/layla5499?tab=repositories)
+
+---
+
+## 🤝 Connect With Me
+
 I'm open to professional opportunities, software development projects, and meaningful collaborations.
-- 💻 GitHub: @layla5499
-- 📧 Email: laylaosman111@gmail.com
-<div align="center">✨ Code · Create · Innovate
-Building digital solutions with creativity, functionality, and purpose.
 
-⭐ Thank you for visiting my GitHub profile!
+- 💻 **GitHub:** [github.com/layla5499](https://github.com/layla5499)
+- 📧 **Email:** [laylaosman111@gmail.com](mailto:laylaosman111@gmail.com)
+- 💼 **LinkedIn:** Coming Soon
+- 🌐 **Portfolio Website:** Coming Soon
 
-© Layla Osman Ibrahim
-</div>
+**Let's connect, collaborate, and build something amazing!** 🚀
+
+---
+
+### ✨ Code. Create. Innovate.
+
+*Building digital solutions with creativity, functionality, and purpose.*
+
+⭐ **Thank you for visiting my GitHub profile!**
 
 **© Layla Osman Ibrahim**
