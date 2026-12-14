@@ -95,7 +95,7 @@ My approach: Design with purpose. Develop with precision. Deliver with quality.
 Explore my repositories to discover full-stack applications, software development projects, and practical technology solutions.
 
 🔗 Explore My GitHub Repositories
-🤝 Connect With Me
+<h3>🤝 Connect With Me</h3>
 I'm open to professional opportunities, software development projects, and meaningful collaborations.
 <p align="center">
   <a href="https://github.com/layla5499"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-layla5499-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
