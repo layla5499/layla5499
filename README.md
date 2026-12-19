@@ -126,7 +126,7 @@ I enjoy combining cloud technologies, software development, and user-centered de
 
 ## 🚀 Featured Projects
 
-### 🛍️ LAYLA E-Commerce
+### 🛍️ LAYLO E-Commerce
 
 **Full-Stack E-Commerce Web Application**
 
