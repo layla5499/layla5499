@@ -9,15 +9,9 @@
 
 📍 Mogadishu, Somalia
 
-<a href="https://github.com/layla5499">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/layla-osman-968294409/">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:laylaosman111@gmail.com">
-  <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/layla5499)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/layla-osman-968294409/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laylaosman111@gmail.com)
 
 </div>
 
@@ -25,18 +19,18 @@
 
 ## 👩‍💻 About Me
 
-I'm Layla Osman Ibrahim, a technology enthusiast and university student at Somali National University (SNU), focused on cloud infrastructure, cloud security, and full-stack development.
+I'm Layla Osman Ibrahim, a technology enthusiast and undergraduate student at Somali National University (SNU), focused on cloud infrastructure, cloud security, and full-stack development.
 
-I enjoy building secure, scalable, and user-friendly digital solutions by combining cloud technologies, software development, and thoughtful interface design. I am also exploring artificial intelligence and its potential to solve real-world problems.
+I enjoy combining cloud technologies, software development, and user-centered design to create secure, scalable, and practical digital solutions. I am currently expanding my knowledge in artificial intelligence and its applications in modern technology.
 
-- ☁️ Working with AWS cloud technologies.
-- 🔐 Interested in secure and reliable cloud infrastructure.
+- ☁️ Working with AWS cloud technologies and infrastructure.
+- 🔐 Interested in secure and reliable cloud environments.
 - 💻 Building modern full-stack web applications.
-- ⚙️ Developing RESTful APIs and database-driven solutions.
-- 🎨 Creating responsive and user-centered interfaces.
+- ⚙️ Developing RESTful APIs and database-driven systems.
+- 🎨 Designing responsive and user-centered interfaces.
 - 🤖 Currently learning AI Engineering.
-- 🌱 Committed to continuous learning and professional growth.
-- 🤝 Open to professional opportunities and meaningful collaborations.
+- 🌱 Committed to continuous learning and innovation.
+- 🤝 Open to professional opportunities and collaborations.
 
 ---
 
@@ -44,62 +38,68 @@ I enjoy building secure, scalable, and user-friendly digital solutions by combin
 
 ### ☁️ Cloud Infrastructure & Security
 
-<p>
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
-</p>
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge)
+![S3](https://img.shields.io/badge/S3-FF9900?style=for-the-badge)
+![IAM](https://img.shields.io/badge/IAM-FF9900?style=for-the-badge)
+![VPC](https://img.shields.io/badge/VPC-FF9900?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FF9900?style=for-the-badge)
 
-Areas of interest:
-
-- Cloud Infrastructure
-- Cloud Security
-- Cloud Deployment
-- Identity and Access Management
-- Secure System Architecture
+---
 
 ### 🎨 Frontend Development
 
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-155E92?style=for-the-badge)
+![CSS3](https://img.shields.io/badge/CSS3-155E92?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-155E92?style=for-the-badge)
+![React](https://img.shields.io/badge/React-155E92?style=for-the-badge)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-155E92?style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-155E92?style=for-the-badge)
+
+---
 
 ### ⚙️ Backend Development
 
-<p>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img alt="REST API" src="https://img.shields.io/badge/REST_API-0A66C2?style=for-the-badge" />
-  <img alt="JWT" src="https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-267044?style=for-the-badge)
+![Express.js](https://img.shields.io/badge/Express.js-267044?style=for-the-badge)
+![Django](https://img.shields.io/badge/Django-267044?style=for-the-badge)
+![Django REST Framework](https://img.shields.io/badge/DRF-267044?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-267044?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-267044?style=for-the-badge)
+
+---
 
 ### 🗄️ Database & ORM
 
-<p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4459A8?style=for-the-badge)
+![Prisma ORM](https://img.shields.io/badge/Prisma_ORM-4459A8?style=for-the-badge)
+
+---
 
 ### 🔧 Development Tools
 
-<p>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
-</p>
+![Git](https://img.shields.io/badge/Git-475569?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-475569?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-475569?style=for-the-badge)
+![npm](https://img.shields.io/badge/npm-475569?style=for-the-badge)
 
-### ✨ UI/UX & Design
+---
 
-- Responsive Web Design
-- User Interface Design
-- User Experience Design
-- Modern Web Layouts
-- User-Centered Design
+### 🎨 UI/UX Design
+
+![Figma](https://img.shields.io/badge/Figma-7942A8?style=for-the-badge)
+![Wireframing](https://img.shields.io/badge/Wireframing-7942A8?style=for-the-badge)
+![Prototyping](https://img.shields.io/badge/Prototyping-7942A8?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-7942A8?style=for-the-badge)
+
+---
+
+### 🤖 Artificial Intelligence — Currently Learning
+
+![Python](https://img.shields.io/badge/Python-0D9488?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0D9488?style=for-the-badge)
+![AI Engineering](https://img.shields.io/badge/AI_Engineering-0D9488?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-0D9488?style=for-the-badge)
 
 ---
 
@@ -117,13 +117,21 @@ A modern online shopping platform designed to provide customers with a seamless,
 - Product catalogue and category management
 - Customer registration and authentication
 - Shopping cart and checkout functionality
-- Administrative dashboard
+- Professional administrative dashboard
 - Inventory and order management
 - Customer account management
 - RESTful backend APIs
 - PostgreSQL database integration
+- Responsive and user-centered interface
 
-**Tech Stack:** React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS.
+#### Technologies Used
+
+![React](https://img.shields.io/badge/React-155E92?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-267044?style=flat-square)
+![Express](https://img.shields.io/badge/Express.js-267044?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4459A8?style=flat-square)
+![Prisma](https://img.shields.io/badge/Prisma-4459A8?style=flat-square)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-155E92?style=flat-square)
 
 ---
 
@@ -131,7 +139,7 @@ A modern online shopping platform designed to provide customers with a seamless,
 
 **Full-Stack Hotel Management Application**
 
-A comprehensive hotel management platform designed to simplify hospitality operations, improve guest services, and streamline hotel administration.
+A comprehensive hotel management platform designed to simplify hospitality operations, improve guest services, and streamline administrative workflows.
 
 #### Key Features
 
@@ -143,36 +151,25 @@ A comprehensive hotel management platform designed to simplify hospitality opera
 - Room availability tracking
 - Occupancy and revenue reporting
 
-**Tech Stack:** React.js, Django REST Framework, PostgreSQL.
+#### Technologies Used
+
+![React](https://img.shields.io/badge/React-155E92?style=flat-square)
+![Django](https://img.shields.io/badge/Django-267044?style=flat-square)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-267044?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4459A8?style=flat-square)
 
 ---
 
-## 💡 Areas of Expertise & Interest
+## 💡 Areas of Interest
 
-- ☁️ Cloud Infrastructure & Security
-- 🌐 Full-Stack Web Development
-- 🛒 E-Commerce Platforms
-- 🏨 Business Management Systems
-- 📊 Administrative Dashboards
-- 🔗 RESTful APIs & Backend Integrations
-- 🗄️ Database-Driven Applications
-- 📱 Responsive Web Applications
-- 🎨 UI/UX Design
-
----
-
-## 🤖 Currently Learning
-
-I am expanding my knowledge in the following areas:
-
-- Artificial Intelligence Engineering
-- Python for Artificial Intelligence
-- Machine Learning
-- Generative AI
-- AI-Powered Applications
-- Advanced Cloud Security
-
-My goal is to combine cloud infrastructure, software development, and artificial intelligence to build secure, intelligent, and scalable technology solutions.
+| Area | Professional Focus |
+| :--- | :--- |
+| ☁️ Cloud Computing | AWS infrastructure and cloud deployment |
+| 🔐 Cloud Security | Secure cloud environments and access management |
+| 💻 Full-Stack Development | Modern frontend and backend applications |
+| 🤖 Artificial Intelligence | Intelligent applications and AI engineering |
+| 🎨 UI/UX Design | Responsive and user-centered interfaces |
+| 🗄️ Database Management | Database-driven software solutions |
 
 ---
 
@@ -182,20 +179,36 @@ My goal is to combine cloud infrastructure, software development, and artificial
 
 Undergraduate Student
 
-Mogadishu, Somalia
+📍 Mogadishu, Somalia
+
+---
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence Engineering
+- Python for Artificial Intelligence
+- Machine Learning
+- Generative AI
+- AI-Powered Applications
+- Advanced Cloud Infrastructure & Security
+
+My goal is to combine cloud technologies, artificial intelligence, and software development to create secure, intelligent, and scalable digital solutions.
 
 ---
 
 ## 🎯 Professional Focus
 
-My professional interests focus on building solutions that combine:
+I believe that effective technology should combine security, functionality, scalability, and thoughtful design.
+
+My professional focus includes:
 
 - Secure and reliable infrastructure
-- Scalable software architecture
+- Scalable cloud environments
 - Clean and maintainable code
-- Intelligent technology solutions
+- Practical software architecture
 - Performance and security
-- Intuitive user experiences
+- Intelligent digital solutions
+- Exceptional user experiences
 
 > Build securely. Design thoughtfully. Innovate intelligently.
 
@@ -203,17 +216,17 @@ My professional interests focus on building solutions that combine:
 
 ## 📂 GitHub Repositories
 
-Explore my repositories to discover software development projects, full-stack applications, and practical technology solutions.
+Explore my repositories to discover my software development projects, full-stack applications, and practical technology solutions.
 
-[![Explore My Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/layla5499?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/layla5499?tab=repositories)
 
 ---
 
 ## 🤝 Connect With Me
 
-I'm open to professional networking, collaborative projects, internships, and opportunities in cloud computing, software development, and emerging technologies.
+I'm open to professional opportunities, internships, technology projects, and meaningful collaborations.
 
-<p>
+<p align="center">
   <a href="https://github.com/layla5499">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -225,10 +238,10 @@ I'm open to professional networking, collaborative projects, internships, and op
   </a>
 </p>
 
-- **GitHub:** [layla5499](https://github.com/layla5499)
-- **LinkedIn:** [Layla Osman Ibrahim](https://www.linkedin.com/in/layla-osman-968294409/)
-- **Email:** laylaosman111@gmail.com
-- **Portfolio:** Coming Soon
+- 💻 **GitHub:** [layla5499](https://github.com/layla5499)
+- 💼 **LinkedIn:** [Layla Osman Ibrahim](https://www.linkedin.com/in/layla-osman-968294409/)
+- 📧 **Email:** [laylaosman111@gmail.com](mailto:laylaosman111@gmail.com)
+- 🌐 **Portfolio Website:** Coming Soon
 
 ---
 
@@ -238,6 +251,8 @@ I'm open to professional networking, collaborative projects, internships, and op
 
 *Creating secure, scalable, and intelligent digital solutions.*
 
-**Thank you for visiting my profile!**
+**Let's connect, collaborate, and build something meaningful!**
+
+© Layla Osman Ibrahim
 
 </div>
