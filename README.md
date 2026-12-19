@@ -1,73 +1,140 @@
-<div align="center"><h1>Hi, I'm Layla Osman Ibrahim! 👋</h1><h3>Cloud Infrastructure & Security (AWS) | Full-Stack Developer | Aspiring AI Engineer | UI/UX Enthusiast</h3><p>Welcome to my GitHub profile! 🚀</p><p><strong>Thoughtful interfaces. Practical software. Scalable solutions.</strong></p><p>📍 Mogadishu, Somalia</p><p>
-  <a href="https://github.com/layla5499"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-View%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:laylaosman111@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p></div><h3>👩‍💻About Me </h3>
-I'm Layla Osman Ibrahim, a full-stack developer focused on creating modern, responsive, and user-friendly web applications. I bring together thoughtful interface design, practical backend development, and database-driven architecture to turn ideas into functional digital products.
-- 💼 Full-Stack Developer focused on modern web applications.
-- 🚀 Building complete frontend and backend solutions.
-- 🎨 Creating elegant, responsive, and user-centered interfaces.
-- 🛠️ Working with React, JavaScript, Node.js, Express.js, and PostgreSQL.
-- 🔐 Developing secure authentication systems, REST APIs, and database-driven applications.
-- 💡 Passionate about software engineering, problem-solving, and technology innovation.
-- 🌍 Creating digital solutions that make a real-world impact.
+
+<div align="center">
+
+# Hi, I'm Layla Osman Ibrahim! 👋
+
+### Cloud Infrastructure & Security (AWS) | Full-Stack Developer | Aspiring AI Engineer | UI/UX Enthusiast
+
+**Building secure infrastructure, scalable applications, and intelligent solutions.**
+
+📍 Mogadishu, Somalia
+
+<a href="https://github.com/layla5499">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/layla-osman-968294409/">
+  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:laylaosman111@gmail.com">
+  <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I'm Layla Osman Ibrahim, a technology enthusiast and university student at Somali National University (SNU), focused on cloud infrastructure, cloud security, and full-stack development.
+
+I enjoy building secure, scalable, and user-friendly digital solutions by combining cloud technologies, software development, and thoughtful interface design. I am also exploring artificial intelligence and its potential to solve real-world problems.
+
+- ☁️ Working with AWS cloud technologies.
+- 🔐 Interested in secure and reliable cloud infrastructure.
+- 💻 Building modern full-stack web applications.
+- ⚙️ Developing RESTful APIs and database-driven solutions.
+- 🎨 Creating responsive and user-centered interfaces.
+- 🤖 Currently learning AI Engineering.
+- 🌱 Committed to continuous learning and professional growth.
 - 🤝 Open to professional opportunities and meaningful collaborations.
-🛠️ Tech Stack & Tools
-🎨 Frontend Development
-HTML5 • CSS3 • JavaScript • React.js • Tailwind CSS • Vite
-<p align="center">
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### ☁️ Cloud Infrastructure & Security
+
+<p>
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
+</p>
+
+Areas of interest:
+
+- Cloud Infrastructure
+- Cloud Security
+- Cloud Deployment
+- Identity and Access Management
+- Secure System Architecture
+
+### 🎨 Frontend Development
+
+<p>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-</p>⚙️ Backend Development
-Node.js • Express.js • RESTful APIs • JWT Authentication • Django REST Framework
-<p align="center">
+</p>
+
+### ⚙️ Backend Development
+
+<p>
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img alt="REST API" src="https://img.shields.io/badge/REST-API-0A66C2?style=for-the-badge" />
-</p>🗄️ Database & ORM
-PostgreSQL • Prisma ORM
-<p align="center">
+  <img alt="REST API" src="https://img.shields.io/badge/REST_API-0A66C2?style=for-the-badge" />
+  <img alt="JWT" src="https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
+
+### 🗄️ Database & ORM
+
+<p>
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-</p>🔧 Development Tools
-Git • GitHub • Visual Studio Code • npm
-<p align="center">
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+</p>
+
+### 🔧 Development Tools
+
+<p>
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
-</p>✨ UI/UX & Design
-Responsive Web Design • User Interface Design • User Experience • Modern Web Layouts
-🚀 Featured Projects
-🛍️ LAYLA E-Commerce
-Full-Stack E-Commerce Web Application
+  <img alt="npm" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+</p>
 
-A modern, professional online shopping platform designed to provide customers with a seamless, secure, and engaging shopping experience.
+### ✨ UI/UX & Design
 
-<h3>Key Features </h3>:
+- Responsive Web Design
+- User Interface Design
+- User Experience Design
+- Modern Web Layouts
+- User-Centered Design
+
+---
+
+## 🚀 Featured Projects
+
+### 🛍️ LAYLA E-Commerce
+
+**Full-Stack E-Commerce Web Application**
+
+A modern online shopping platform designed to provide customers with a seamless, secure, and engaging shopping experience.
+
+#### Key Features
+
 - Responsive customer storefront
 - Product catalogue and category management
 - Customer registration and authentication
 - Shopping cart and checkout functionality
-- Professional admin dashboard
+- Administrative dashboard
 - Inventory and order management
 - Customer account management
 - RESTful backend APIs
 - PostgreSQL database integration
-- Modern responsive UI/UX
-Technologies: React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS
 
-🔗 Explore LAYLA E-Commerce
-🏨 OmniHotel — Hotel Management System
-Full-Stack Hotel Management Application
+**Tech Stack:** React.js, Node.js, Express.js, PostgreSQL, Prisma ORM, Tailwind CSS.
+
+---
+
+### 🏨 OmniHotel — Hotel Management System
+
+**Full-Stack Hotel Management Application**
 
 A comprehensive hotel management platform designed to simplify hospitality operations, improve guest services, and streamline hotel administration.
 
-Key Features.
+#### Key Features
+
 - Room and reservation management
 - Guest information management
 - Check-in and checkout workflows
@@ -75,39 +142,102 @@ Key Features.
 - Administrative dashboard
 - Room availability tracking
 - Occupancy and revenue reporting
-Technologies: React.js, Django REST Framework, PostgreSQL
-💡 What I Build
-- 🌐 Modern Websites & Web Applications
+
+**Tech Stack:** React.js, Django REST Framework, PostgreSQL.
+
+---
+
+## 💡 Areas of Expertise & Interest
+
+- ☁️ Cloud Infrastructure & Security
+- 🌐 Full-Stack Web Development
 - 🛒 E-Commerce Platforms
-- 🏨 Hotel & Business Management Systems
-- 📊 Professional Administrative Dashboards
+- 🏨 Business Management Systems
+- 📊 Administrative Dashboards
 - 🔗 RESTful APIs & Backend Integrations
 - 🗄️ Database-Driven Applications
-- 📱 Responsive Web Interfaces
-- 🎨 Modern UI/UX Experiences
-🎯 Professional Focus
-My work focuses on creating reliable, scalable, and visually engaging digital products.
+- 📱 Responsive Web Applications
+- 🎨 UI/UX Design
 
-I value clean code, thoughtful system architecture, performance, security, and intuitive user experiences.
+---
 
-My approach: Design with purpose. Develop with precision. Deliver with quality.
-📊 GitHub Activity
-Explore my repositories to discover full-stack applications, software development projects, and practical technology solutions.
+## 🤖 Currently Learning
 
-🔗 Explore My GitHub Repositories
-<h3>🤝 Connect With Me</h3>
-I'm open to professional opportunities, software development projects, and meaningful collaborations.
-<p align="center">
-  <a href="https://github.com/layla5499"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-layla5499-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:laylaosman111@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>- 💻 GitHub: github.com/layla5499
-- 📧 Email: laylaosman111@gmail.com
-- 💼 LinkedIn: Coming Soon
-- 🌐 Portfolio Website: Coming Soon
+I am expanding my knowledge in the following areas:
+
+- Artificial Intelligence Engineering
+- Python for Artificial Intelligence
+- Machine Learning
+- Generative AI
+- AI-Powered Applications
+- Advanced Cloud Security
+
+My goal is to combine cloud infrastructure, software development, and artificial intelligence to build secure, intelligent, and scalable technology solutions.
+
+---
+
+## 🎓 Education
+
+**Somali National University (SNU)**
+
+Undergraduate Student
+
+Mogadishu, Somalia
+
+---
+
+## 🎯 Professional Focus
+
+My professional interests focus on building solutions that combine:
+
+- Secure and reliable infrastructure
+- Scalable software architecture
+- Clean and maintainable code
+- Intelligent technology solutions
+- Performance and security
+- Intuitive user experiences
+
+> Build securely. Design thoughtfully. Innovate intelligently.
+
+---
+
+## 📂 GitHub Repositories
+
+Explore my repositories to discover software development projects, full-stack applications, and practical technology solutions.
+
+[![Explore My Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/layla5499?tab=repositories)
+
+---
+
+## 🤝 Connect With Me
+
+I'm open to professional networking, collaborative projects, internships, and opportunities in cloud computing, software development, and emerging technologies.
+
+<p>
+  <a href="https://github.com/layla5499">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/layla-osman-968294409/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:laylaosman111@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+- **GitHub:** [layla5499](https://github.com/layla5499)
+- **LinkedIn:** [Layla Osman Ibrahim](https://www.linkedin.com/in/layla-osman-968294409/)
+- **Email:** laylaosman111@gmail.com
+- **Portfolio:** Coming Soon
+
+---
+
 <div align="center">
-  <p><strong>Let's connect, collaborate, and build something amazing!</strong> 🚀</p>
-  <h3>✨ Code. Create. Innovate.</h3>
-  <p><em>Building digital solutions with creativity, functionality, and purpose.</em></p>
-  <p>⭐ <strong>Thank you for visiting my GitHub profile!</strong></p>
-  <p><strong>© Layla Osman Ibrahim</strong></p>
+
+### ✨ Build. Secure. Innovate.
+
+*Creating secure, scalable, and intelligent digital solutions.*
+
+**Thank you for visiting my profile!**
+
 </div>
