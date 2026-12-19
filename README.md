@@ -36,8 +36,6 @@ I enjoy combining cloud technologies, software development, and user-centered de
 
 ## 🛠️ Tech Stack & Tools
 
-## 🛠️ Tech Stack & Tools
-
 ### ☁️ Cloud Infrastructure & Security
 
 ![AWS](https://img.shields.io/badge/AWS-1E3A5F?style=for-the-badge)
