@@ -1,4 +1,4 @@
-<div align="center"><h1>Hi, I'm Layla Osman Ibrahim! 👋</h1><h3>Full-Stack Developer | Software Engineer | Cloud Computing (AWS) ☁️ | UI/UX Enthusiast</h3><p>Welcome to my GitHub profile! 🚀</p><p><strong>Thoughtful interfaces. Practical software. Scalable solutions.</strong></p><p>📍 Mogadishu, Somalia</p><p>
+<div align="center"><h1>Hi, I'm Layla Osman Ibrahim! 👋</h1><h3>Cloud Infrastructure & Security (AWS) | Full-Stack Developer | Aspiring AI Engineer | UI/UX Enthusiast</h3><p>Welcome to my GitHub profile! 🚀</p><p><strong>Thoughtful interfaces. Practical software. Scalable solutions.</strong></p><p>📍 Mogadishu, Somalia</p><p>
   <a href="https://github.com/layla5499"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-View%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:laylaosman111@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p></div><h3>👩‍💻About Me </h3>
