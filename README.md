@@ -36,43 +36,45 @@ I enjoy combining cloud technologies, software development, and user-centered de
 
 ## 🛠️ Tech Stack & Tools
 
+## 🛠️ Tech Stack & Tools
+
 ### ☁️ Cloud Infrastructure & Security
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge)
-![S3](https://img.shields.io/badge/S3-FF9900?style=for-the-badge)
-![IAM](https://img.shields.io/badge/IAM-FF9900?style=for-the-badge)
-![VPC](https://img.shields.io/badge/VPC-FF9900?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FF9900?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-1E3A5F?style=for-the-badge)
+![EC2](https://img.shields.io/badge/EC2-1E3A5F?style=for-the-badge)
+![S3](https://img.shields.io/badge/S3-1E3A5F?style=for-the-badge)
+![IAM](https://img.shields.io/badge/IAM-1E3A5F?style=for-the-badge)
+![VPC](https://img.shields.io/badge/VPC-1E3A5F?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-1E3A5F?style=for-the-badge)
 
 ---
 
 ### 🎨 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-155E92?style=for-the-badge)
-![CSS3](https://img.shields.io/badge/CSS3-155E92?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-155E92?style=for-the-badge)
-![React](https://img.shields.io/badge/React-155E92?style=for-the-badge)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-155E92?style=for-the-badge)
-![Vite](https://img.shields.io/badge/Vite-155E92?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-24557A?style=for-the-badge)
+![CSS3](https://img.shields.io/badge/CSS3-24557A?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-24557A?style=for-the-badge)
+![React](https://img.shields.io/badge/React-24557A?style=for-the-badge)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24557A?style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-24557A?style=for-the-badge)
 
 ---
 
 ### ⚙️ Backend Development
 
-![Node.js](https://img.shields.io/badge/Node.js-267044?style=for-the-badge)
-![Express.js](https://img.shields.io/badge/Express.js-267044?style=for-the-badge)
-![Django](https://img.shields.io/badge/Django-267044?style=for-the-badge)
-![Django REST Framework](https://img.shields.io/badge/DRF-267044?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-267044?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-267044?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-286483?style=for-the-badge)
+![Express.js](https://img.shields.io/badge/Express.js-286483?style=for-the-badge)
+![Django](https://img.shields.io/badge/Django-286483?style=for-the-badge)
+![Django REST Framework](https://img.shields.io/badge/DRF-286483?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-286483?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-286483?style=for-the-badge)
 
 ---
 
 ### 🗄️ Database & ORM
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4459A8?style=for-the-badge)
-![Prisma ORM](https://img.shields.io/badge/Prisma_ORM-4459A8?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-365D80?style=for-the-badge)
+![Prisma ORM](https://img.shields.io/badge/Prisma_ORM-365D80?style=for-the-badge)
 
 ---
 
@@ -82,6 +84,27 @@ I enjoy combining cloud technologies, software development, and user-centered de
 ![GitHub](https://img.shields.io/badge/GitHub-475569?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-475569?style=for-the-badge)
 ![npm](https://img.shields.io/badge/npm-475569?style=for-the-badge)
+
+---
+
+### 🎨 UI/UX Design
+
+![Figma](https://img.shields.io/badge/Figma-4C5285?style=for-the-badge)
+![Wireframing](https://img.shields.io/badge/Wireframing-4C5285?style=for-the-badge)
+![Prototyping](https://img.shields.io/badge/Prototyping-4C5285?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-4C5285?style=for-the-badge)
+
+---
+
+### 🤖 Artificial Intelligence — Currently Learning
+
+![Python](https://img.shields.io/badge/Python-365E75?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-365E75?style=for-the-badge)
+![AI Engineering](https://img.shields.io/badge/AI_Engineering-365E75?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-365E75?style=for-the-badge)
+
+---
+
 
 ---
 
